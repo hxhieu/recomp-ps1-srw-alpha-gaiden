@@ -1,12 +1,30 @@
 _working
 games/*/_working/
-.serena/cache/
 .venv/
 __pycache__/
 *.pyc
-.neuralmemory
-.codebase-memory
-# CocoIndex Code (ccc)
-/.cocoindex_code/
 /.ruff_cache
 /reviews
+
+# Local indexes and overrides. Keep .serena/project.yml shared.
+/.cocoindex_code/
+.serena/cache/
+/.serena/project.local.yml
+/.serena/memories/
+.cache/clangd/
+.neuralmemory
+.codebase-memory
+
+# PSXRecomp build output, private disc data and local player files
+build/
+/generated/
+/disc/
+/saves/
+/dist/
+*.mcr
+*.cue
+*.bin
+*.iso
+*.chd
+*.ecm
+SLPS_035.77

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.24)
+project(SRWAlphaGaiden C CXX)
+set(PSXRECOMP_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/psxrecomp" CACHE PATH "Shared engine")
+include("${PSXRECOMP_ROOT}/cmake/PsxTitle.cmake")
+psxrecomp_add_title()

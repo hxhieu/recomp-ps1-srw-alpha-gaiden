@@ -1,0 +1,53 @@
+# Alpha Gaiden v1.2 (SLPS-03577), Aeon Genesis English patch v0.95b.
+
+[game]
+name = "Super Robot Wars Alpha Gaiden"
+id = "SLPS-03577"
+players = 1
+exe = "disc/SLPS_035.77"
+disc = "disc/Super Robot Wars Alpha Gaiden.cue"
+load_address = "0x80010000"
+entry_pc = "0x800225E0"
+text_size = "0x0004F000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Super Robot Wars Alpha Gaiden.bin"
+cue_name = "Super Robot Wars Alpha Gaiden.cue"
+boot_exe = "SLPS_035.77"
+known_sizes = [718394880]
+known_md5 = [
+  "2111cfd8fb37d45d41b8c5c301c65f70",
+]
+known_sha1 = [
+  "9dad894c54234a911428cf8e9dcac9b0a4eedbde",
+]
+known_crc32 = [
+  "0d1423fc",
+]
+
+[recompiler]
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "build/generated/game"
+strict = true
+
+[runtime]
+openbios = true
+window_title = "Super Robot Wars Alpha Gaiden Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Disc identity from the original probe. Netplay is disabled in title.toml.
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "f7e12b843aef56f422ac4216f5dc85f8c85b9d2678cc6d17e62af51d94139075"

@@ -1,0 +1,6 @@
+[title]
+executable = "SRWAlphaGaiden"
+
+[build]
+netplay = false
+bios_stems = ["OpenBIOS"]

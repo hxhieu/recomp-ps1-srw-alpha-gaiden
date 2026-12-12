@@ -1,0 +1,9 @@
+Super Robot Wars Alpha Gaiden @VERSION@
+
+Open SRWAlphaGaiden.exe on Windows or the AppImage on Linux. Select the
+CUE for your Japanese v1.2 disc with the Aeon Genesis English patch v0.95b.
+Keep the decoded BIN beside the CUE. The application includes OpenBIOS.
+
+Use the launcher to configure controls, graphics and mods.
+
+Keep your native memory cards and settings when updating the application.
