@@ -27,14 +27,32 @@ The build activates the project toolchain, prepares the disc, generates C
 from the boot executable and compiles the native application. On the first
 build, CMake may download dependencies.
 
+The Windows build installs the game in `D:\Games\SRWAGRecomp`. Set
+`$env:SRWAG_INSTALL_DIR` to another absolute path before building and running
+to use a different folder. CMake and Ninja keep their files in `_working/game/`.
+
+Every successful build refreshes the executable, `game.toml`, `title.toml`,
+assets, OpenBIOS and bundled mods. The installer copies the prepared disc
+once and checks its hash on later builds. Keep this installation private
+because it includes your disc data.
+
+The launcher stores `settings.toml` beside the installed executable.
+Memory cards, save states and replays live in its `saves/` folder. Rebuilding
+leaves those files, controller bindings and mod preferences alone.
+
 ## Run
 
-From the repository root, launch the application with the prepared disc.
+Open `D:\Games\SRWAGRecomp\SRWAlphaGaiden.exe` directly, or run the installed
+game from the repository root with the following command.
 
 ```powershell
-.\tools\activate.ps1
-.\_working\game\SRWAlphaGaiden.exe --game .\game.toml --disc '.\disc\Super Robot Wars Alpha Gaiden.cue'
+.\tools\run.ps1
 ```
+
+The script sends freeze dumps, the heartbeat and the last-run report to
+`_working/diagnostics/`. A direct launch writes these reports to the current
+working directory. Both launch methods use the same installed settings and
+saves. Use absolute paths for extra file arguments passed to the script.
 
 ## Project files
 

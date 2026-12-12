@@ -28,3 +28,7 @@ build/
 *.chd
 *.ecm
 SLPS_035.77
+
+# Run artifacts
+/psx_*
+/*_dump.jsonl

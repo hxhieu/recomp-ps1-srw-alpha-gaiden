@@ -33,6 +33,9 @@ try {
     if ($LASTEXITCODE) { throw 'Game configuration failed.' }
     cmake --build _working/game --target psx-runtime --parallel $Jobs
     if ($LASTEXITCODE) { throw 'Game compilation failed.' }
+
+    python "$PSScriptRoot\install.py" $env:SRWAG_INSTALL_DIR
+    if ($LASTEXITCODE) { throw 'Game installation failed.' }
 }
 finally {
     Pop-Location

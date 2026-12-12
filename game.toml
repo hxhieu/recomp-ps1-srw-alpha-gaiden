@@ -41,9 +41,14 @@ overlay_cache = true
 
 [video]
 renderer = "opengl"
+post_shader = "assets/shaders/xbr.pfx"
+# Keep audio fed while OpenGL draws the tactical map and waits for VSync.
+render_thread = true
+present_thread = true
 aspect_ratio = "4:3"
 
 [controller]
+multitap_analog = true
 default_mode = "digital"
 
 # Disc identity from the original probe. Netplay is disabled in title.toml.

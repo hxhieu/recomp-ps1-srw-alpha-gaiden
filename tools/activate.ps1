@@ -39,5 +39,6 @@ $env:RC = "$prefix\bin\windres.exe"
 $env:ZLIB_ROOT = $prefix
 $env:CMAKE_PREFIX_PATH = $prefix
 $env:CMAKE_GENERATOR = 'Ninja'
+if (!$env:SRWAG_INSTALL_DIR) { $env:SRWAG_INSTALL_DIR = 'D:\Games\SRWAGRecomp' }
 
 Write-Host "UCRT64 GCC $(gcc.exe -dumpfullversion) at $prefix"

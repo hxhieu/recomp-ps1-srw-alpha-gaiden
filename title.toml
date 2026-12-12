@@ -4,3 +4,4 @@ executable = "SRWAlphaGaiden"
 [build]
 netplay = false
 bios_stems = ["OpenBIOS"]
+copy_directories = ["assets/shaders"]
