@@ -1,0 +1,12 @@
+_working
+games/*/_working/
+.serena/cache/
+.venv/
+__pycache__/
+*.pyc
+.neuralmemory
+.codebase-memory
+# CocoIndex Code (ccc)
+/.cocoindex_code/
+/.ruff_cache
+/reviews
